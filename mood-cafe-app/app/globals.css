@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C1440E;
+  --color-bg-light: #F5ECD7;
+  --color-bg-dark: #2C1A0E;
+  --color-gradient-start: #2D4A2D;
+  --color-gold: #E87C2B;
+}
+
+:root {
+  --background: var(--color-bg-light);
+  --foreground: var(--color-bg-dark);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 15s ease infinite;
+}
